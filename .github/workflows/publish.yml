@@ -14,12 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # npm >= 11.5 is what exchanges the OIDC token for publish rights, and
+      # the Node 24 image ships it. No registry-url: it would write an .npmrc
+      # with an empty _authToken placeholder, and no NODE_AUTH_TOKEN: a token
+      # and an OIDC publish do not mix.
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-          registry-url: https://registry.npmjs.org
+          node-version: 24
       - run: npm ci
       - run: npm test
       - run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
