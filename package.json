@@ -1,0 +1,48 @@
+{
+  "name": "pi-parrot",
+  "version": "0.1.0",
+  "description": "Pi's logo morphs into a parrot when an empty session opens.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "tui",
+    "animation",
+    "ascii-art"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Bekaboo/pi-parrot.git"
+  },
+  "type": "module",
+  "scripts": {
+    "check": "biome check .",
+    "fix": "biome check --write .",
+    "test": "node --test test/"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.5.0",
+    "@earendil-works/pi-tui": "^1.5.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@earendil-works/pi-coding-agent": "1.5.0",
+    "@earendil-works/pi-tui": "1.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
