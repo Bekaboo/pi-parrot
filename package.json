@@ -1,6 +1,6 @@
 {
   "name": "pi-parrot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Pi's logo morphs into a parrot when an empty session opens.",
   "keywords": [
     "pi-package",
