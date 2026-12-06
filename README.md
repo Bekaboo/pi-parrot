@@ -15,7 +15,7 @@ that likes to sing and flap its wings.
 
 ## Features
 
-This extension make the default Pi logo gradually recomposes to a lovely parrot
+This extension makes the default Pi logo gradually recompose to a lovely parrot
 when an empty session opens, then flies back into the logo once the session
 holds its first message.
 
